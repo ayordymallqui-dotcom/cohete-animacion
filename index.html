@@ -1,0 +1,68 @@
+<html>
+<head>
+<style>
+*{
+    margin:0;
+    padding:0;
+}
+
+#contenedor{
+    width: 500px;
+    height: 250px;
+    border: 1px solid black;
+    margin: auto;
+    overflow: hidden;
+    position: relative;
+
+    /* fondo con estrellas */
+    background: url("img/espacio.jpg") repeat;
+    animation: fondo 5s linear infinite;
+}
+
+/* ANIMACIÓN DEL FONDO */
+@keyframes fondo{
+    from{
+        background-position: 0 0;
+    }
+    to{
+        background-position: -500px 0;
+    }
+}
+
+#cohete{
+    width: 100px;
+    position: absolute;
+    top: 80px;
+    right: -120px; /* empieza fuera */
+
+    animation: mover 4s linear infinite;
+}
+
+/* ANIMACIÓN DEL COHETE */
+@keyframes mover{
+    from{
+        left: -120px;
+    }
+    to{
+        left: 600px;
+    }
+}
+
+#cohete img{
+    width: 100%;
+}
+
+</style>
+</head>
+<body>
+
+<div id="contenedor">
+
+    <div id="cohete">
+        <img src="img/cohete.gif">
+    </div>
+
+</div>
+
+</body>
+</html>
