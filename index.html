@@ -1,68 +1,103 @@
 <html>
 <head>
-<style>
-*{
-    margin:0;
-    padding:0;
-}
+        <title>ANIMACION CS3</title>
+            <style>
+              *{
+                  margin:0px;
+                  padding:0px;
+                }
+            .contenedor{
+                width: 400px;
+                height: 200px;
+                border: 1px solid black;
+                position: relative;/*provoca el centrado con div*/
+                margin: 0 auto; /*centrado del contenedor*/
+                margin-top: 50;
+                overflow: hidden;
+                background-image: url("./img/campo.avif");
+                background-size: cover;
+            
+            }
+            .cuadrito{
+                width: 50px; /*dimension del cuadro*/
+                height: 50px;
+                position: absolute; /*interno*/
+                left: -50px;
+                top: 50px;
+                animation: cuadrito 5s infinite;
 
-#contenedor{
-    width: 500px;
-    height: 250px;
-    border: 1px solid black;
-    margin: auto;
-    overflow: hidden;
-    position: relative;
+            }
+            .cuadrito2{
+                width: 50px; /*dimension del cuadro*/
+                height: 50px;
+                position: absolute; /*interno*/
+                left: -50px;
+                top: 100px;
+                animation: cuadrito2 5s infinite;
 
-    /* fondo con estrellas */
-    background: url("img/espacio.jpg") repeat;
-    animation: fondo 5s linear infinite;
-}
+            }
+            @keyframes cuadrito{
+                0%{
+                   left: -50px;
+                   top: 150px;
+                   rotate:0deg;
+                }
+                50%{
+                    left: 150;
+                    top: 0px;
+                    rotate:60deg;
 
-/* ANIMACIÓN DEL FONDO */
-@keyframes fondo{
-    from{
-        background-position: 0 0;
-    }
-    to{
-        background-position: -500px 0;
-    }
-}
+                }
+                100%{
+                    left: 400;
+                    top: 150px;
+                    rotate:0deg;
+                }
 
-#cohete{
-    width: 100px;
-    position: absolute;
-    top: 80px;
-    right: -120px; /* empieza fuera */
+            }
+            @keyframes cuadrito2{
+                0%{
+                    left: -25px;
+                    top: 0px;
+                    rotate:0deg;
+                }
+                50%{
+                    left: 150;
+                    top: 155px;
+                    rotate:60deg;
 
-    animation: mover 4s linear infinite;
-}
+                }
+                100%{
+                    left: 400;
+                    top: -155px;
+                    rotate:0deg;
+                }
 
-/* ANIMACIÓN DEL COHETE */
-@keyframes mover{
-    from{
-        left: -120px;
-    }
-    to{
-        left: 600px;
-    }
-}
-
-#cohete img{
-    width: 100%;
-}
-
-</style>
+            }
+            .cuadrito img{
+                width: 50px;
+                height: 50px;
+            }
+            .cuadrito2 img{
+                width: 50px;
+                height: 50px;
+            }
+            </style>
 </head>
 <body>
-
-<div id="contenedor">
-
-    <div id="cohete">
-        <img src="img/cohete.gif">
-    </div>
-
-</div>
-
+   <div class="Contenedor">
+      <div class="cuadrito">
+         <img src="./img/abeja.webp" alt="">
+      </div>
+      <div class="cuadrito2">
+        <img src="./img/abeja2.webp" alt="">
+      </div>
+         
+      
+   </div>
+    
+     
+  
+     
 </body>
 </html>
